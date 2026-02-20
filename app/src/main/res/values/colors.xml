@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand_bg">#081219</color>
+    <color name="brand_surface">#13212A</color>
+    <color name="brand_primary">#4CE0B3</color>
+    <color name="brand_alert">#FF4D4D</color>
+    <color name="brand_text">#E7F8F2</color>
+</resources>

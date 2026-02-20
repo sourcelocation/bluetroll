@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/*/build/
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Unit test reports
+**/build/reports/
+**/build/test-results/
+
+# Android Studio captures
+captures/

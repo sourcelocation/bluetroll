@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bluetooth Retriever</string>
+    <string name="service_channel_name">BLE Monitor</string>
+    <string name="service_channel_desc">Persistent BLE scanning service</string>
+    <string name="alert_channel_name">Device Alerts</string>
+    <string name="alert_channel_desc">Urgent alerts for matching BLE devices</string>
+    <string name="service_notification_title">Bluetooth monitor active</string>
+    <string name="service_notification_text">Scanning for tracked devices...</string>
+    <string name="alert_notification_title">Tracked device detected</string>
+</resources>
